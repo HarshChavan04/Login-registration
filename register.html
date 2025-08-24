@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Register</h2>
+  <form id="registerForm">
+    <input type="text" id="username" placeholder="Enter username" required><br><br>
+    <input type="password" id="password" placeholder="Enter password" required><br><br>
+    <button type="submit">Register</button>
+  </form>
+
+  <p>Already have an account? <a href="login.html">Login here</a></p>
+
+  <script>
+    document.getElementById("registerForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      
+      let username = document.getElementById("username").value;
+      let password = document.getElementById("password").value;
+
+      if(localStorage.getItem(username)) {
+        alert("User already exists!");
+      } else {
+        localStorage.setItem(username, password);
+        alert("Registration successful!");
+        window.location.href = "login.html";
+      }
+    });
+  </script>
+</body>
+</html>

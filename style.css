@@ -1,0 +1,58 @@
+/* General styling */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  
+  /* Background image */
+  background-image: url("backg_img.webp");  /* put your image in same folder */
+  background-size: cover;   /* make image cover full screen */
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;            /* make body take full screen height */
+  color: white;             /* text color to contrast background */
+}
+
+/* Make the welcome heading big */
+h2 {
+  font-size: 60px;       /* large font */
+  margin-top: 100px;
+  text-shadow: 2px 2px 5px black; /* adds glow/shadow for visibility */
+}
+
+/* Input box styling */
+input {
+  padding: 10px;
+  margin: 5px;
+  width: 250px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* Button styling */
+button {
+  padding: 12px 20px;
+  background: teal;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: darkcyan;
+}
+
+/* Links */
+a {
+  color: yellow;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
